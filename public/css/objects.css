@@ -1,0 +1,82 @@
+/*
+Heather Marquardt & Dilshan Bedi
+
+154 AA: Quinton
+Final Project
+This is the objects.css sheet
+It styles objects such as button and images for our website
+*/
+
+/* **************************** BUTTONS (not used) **************************** */
+
+button.active { /* active link */
+  background-color: #3f94ea; /* Bright Denim Blue */
+}
+
+button { /* Default Button Values */
+  display: inline-block; /* Ensure buttons take up their own line */
+  border-radius: 12px;
+  background-color: transparent;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #b59bef; /* Pastel Purple  */
+  cursor: pointer; /* Change cursor to pointer */
+}
+
+/* **************************** IMAGES & ICONS **************************** */
+
+.icon {
+  height: 50px;
+  width: 50px;
+}
+
+/* **************************** PRODUCTS **************************** */
+
+.product-container img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  margin: 20px;
+  border: #000000 dotted; /* for visual testing purposes */
+}
+
+/* Grid layout */
+.grid-layout img {
+  display: inline-block;
+  width: 20%; /* Adjust width as needed */
+  margin: 10px;
+}
+
+/* List layout */
+.list-layout img {
+  display: block;
+  margin: 25px auto;
+  width: auto;
+}
+
+#filters {
+  margin-bottom: 15px;
+}
+
+/* Best sellers Section */
+
+#best-sellers a {
+  color: #ecfb99;
+}
+
+#best-sellers {
+  color: #000f61;
+}
+
+/* **************************** SEARCH BAR **************************** */
+
+.search { /* search bar styling */
+  height: 40px;
+  text-align: center;
+  justify-content: center;
+  align-items: center; /* Center child elements horizontally */
+  align-self: center;
+  border-radius: 12px;
+}

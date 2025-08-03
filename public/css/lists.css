@@ -1,0 +1,35 @@
+/*
+Heather Marquardt & Dilshan Bedi
+
+154 AA: Quinton
+Final Project
+This is the lists.css sheet
+It styles the lists on our website
+*/
+
+/* **************************** LIST STYLES **************************** */
+
+ul, ol { /* ALL LISTS */
+  font-size: 16pt;
+  text-align: left;
+  font-family: "Shadows Into Light", sans-serif; /*  neat narrow leaning */
+}
+
+ul.c { /* CIRCLE BULLET */
+  color: #ff8400; /* Bright Orange */
+  list-style-type: circle;
+}
+
+ul.d { /* DISC BULLET */
+  color: #8956fe; /* Bright Lt Purple */
+  list-style-type: disc;
+}
+
+ul.s { /* SQUARE BULLET */
+  color: #00c3ff; /* Bright Lt Blue */
+  list-style-type: square;
+}
+
+ol.ur { /* UPPER CASE LETTERS */
+  list-style-type: upper-roman;
+}

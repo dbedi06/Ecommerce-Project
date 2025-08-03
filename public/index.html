@@ -1,0 +1,105 @@
+<!--
+Heather Marquardt & Dilshan Bedi
+
+154 AA: Quinton
+Final Project
+This is the index.html page
+It builds the home page for the website
+-->
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <!-- Page/Tab Title -->
+  <title>Home</title>
+
+  <meta charset="utf-8">
+
+  <!-- Style Sheet(s) -->
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/nav.css">
+
+  <!--Google Fonts (13)-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Dots&family=Edu+AU+VIC+WA+NT+Hand&family=Glass+Antiqua&family=Indie+Flower&family=Kalnia+Glaze&family=Lora&family=Macondo&family=MedievalSharp&family=Metrophobic&family=Neucha&family=Shadows+Into+Light&family=Share+Tech+Mono&family=Zeyada&display=swap"
+    rel="stylesheet">
+
+  <!-- Link to the JavaScript file(s) -->
+  <script src="./js/index.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1 class="center">404 Finds</h1>
+
+    <!-- NAV BAR -->
+    <nav>
+      <a class="active" href="./index.html">Home</a>
+      <a href="./html/about.html">About</a>
+      <a href="./html/products.html">Products</a>
+      <a id="login-link" href="./html/login.html">Log In</a>
+      <a id="transactions-link" href="./html/transactions.html" class="hidden">Transactions</a><br>
+
+
+      <button class="button spaced icon" onclick="location.href='./html/cart.html'">
+        <img src="./img/cart-shopping.svg" alt="Shopping cart icon">
+      </button>
+      <button id="logout" class="button space icon hidden">Log Out</button>
+
+
+    </nav>
+  </header>
+
+  <main>
+    <!-- CONTENT -->
+    <section id="best-sellers" class="center flex row">
+      <h2 class="center">Best Sellers</h2>
+
+      <article class="product-container">
+        <img src="./img/product1.jpg" alt="Apple Airtag">
+        <h3>
+          The <a href="./html/products.html">Apple Airtag</a> is a key finder, which helps
+          people find personal objects such as keys, bags, apparel, small electronic devices
+          and vehicles.
+        </h3>
+        <img src="./img/product2.jpg" alt="Hydroflask">
+        <h3>
+          The <a href="./html/products.html">Stanley Cup</a> is very popular for its double wall
+          vacuum insulation. Which means drinks stay cold, iced or hot for hours.
+        </h3>
+        <img src="./img/product3.jpg" alt="Smart Doorbell">
+        <h3>
+          The <a href="./html/products.html">Ring Doorbell</a> can see, hear, and speak to who’s
+          there from anywhere with Ring’s best-selling Battery Doorbell. Know what’s up and
+          down with Head-to-Toe Video—featuring 66% more vertical coverage than Video Doorbell
+        </h3>
+        <img src="./img/product4.jpg" alt="Men's Black Hoodie">
+        <h3>
+          This <a href="./html/products.html">Men's Black Hoodie</a> is made with cotton sourced
+          from American farms. A very popular product among buyers.
+        </h3>
+        <img src="./img/product5.jpg" alt="Women's Green Dress">
+        <h3>
+          This <a href="./html/products.html">Green Dress</a> is crafted From Soft And Full Of
+          Stretchy Ribbed Knit Material, Offering You Comfortable And Pleasant Wearing Experience.
+          This Knit Dress Is Sure To Become A Staple In Ladies Fall Winter Closet
+        </h3>
+        <img src="./img/product6.jpg" alt="10 Pound Dumbell Pair">
+        <h3>
+          These <a href="./html/products.html">10 pound dumbbells</a> are perfect for exercise and
+          strength training.
+        </h3>
+      </article>
+    </section>
+
+    <h2 id='error' class='hidden'>Something went wrong, please try again later!</h2>
+
+  </main>
+
+</body>
+
+</html>

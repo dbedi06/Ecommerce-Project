@@ -1,0 +1,66 @@
+<!--
+Heather Marquardt & Dilshan Bedi
+
+154 AA: Quinton
+Final Project
+This is the transactions.html page
+It builds a page for the user to view their transaction history
+This page won't show up in the navigation bar unless the user is logged in
+-->
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <!-- Page/Tab Title -->
+  <title>Transactions</title>
+
+  <meta charset="utf-8">
+
+  <!-- Style Sheet(s) -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/nav.css">
+
+  <!--Google Fonts (13)-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Dots&family=Edu+AU+VIC+WA+NT+Hand&family=Glass+Antiqua&family=Indie+Flower&family=Kalnia+Glaze&family=Lora&family=Macondo&family=MedievalSharp&family=Metrophobic&family=Neucha&family=Shadows+Into+Light&family=Share+Tech+Mono&family=Zeyada&display=swap"
+    rel="stylesheet">
+
+  <!-- Link to the JavaScript file -->
+  <script src="../js/index.js" defer></script>
+  <script src="../js/transactions.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1 class="center">404 Finds</h1>
+
+    <!-- NAV BAR -->
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="./about.html">About</a>
+      <a href="./products.html">Products</a>
+      <a id="login-link" href="./login.html">Log In</a>
+      <a class="active hidden" id="transactions-link" href="./transactions.html">Transactions</a><br>
+
+      <button class="button spaced icon" onclick="location.href='../html/cart.html'">
+        <img src="../img/cart-shopping.svg" alt="Shopping cart icon">
+      </button>
+      <button id="logout" class="button space icon hidden">Log Out</button>
+
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="center">Transactions</h2>
+    <section id="transactions">
+    </section>
+    <h2 id='error' class='hidden'>Something went wrong, please try again later!</h2>
+  </main>
+
+</body>
+
+</html>

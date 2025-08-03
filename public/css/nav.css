@@ -1,0 +1,44 @@
+/*
+Heather Marquardt & Dilshan Bedi
+
+154 AA: Quinton
+Final Project
+This is the nav.css sheet
+It styles the navigation bar
+*/
+
+/* *** Nav Bar *** */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row; /* Stack elements horizontally */
+  color: #ecfb99; /* Pastel Yellow */
+  font-size: 30pt;
+  font-family: "Shadows Into Light", sans-serif; /* neat narrow leaning */
+  width: 95%;
+  border-radius: 12px; /* how rounded the edges are */
+  padding: 2px; /* inside buffer between edge and content */
+  margin: 5px; /* space around outside: top, right, bottom, left */
+  justify-content: space-evenly;
+  text-align: center;
+  align-self: center;
+  background-color: #2d2d2d9f; /* Dark Grey */
+}
+
+nav a.active { /* active link */
+  background-color: #3f94ea; /* Bright Denim Blue */
+}
+
+nav a:hover { /* link hover effect */
+  background-color: #b59bef; /* Pastel Purple  */
+}
+
+nav a, nav a:visited, nav a:hover, nav a:active {
+  color: inherit;
+  text-decoration: none;
+  border-radius: 12px;
+}
+
+.hidden {
+  display: none;
+}

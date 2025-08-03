@@ -1,0 +1,124 @@
+<!--
+Heather Marquardt & Dilshan Bedi
+
+154 AA: Quinton
+Final Project
+This is the login.html page
+It builds a login page for the user to access features such as completing a transaction
+or viewing transaction history
+-->
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <!-- Page/Tab Title -->
+  <title>Log In</title>
+
+  <meta charset="utf-8">
+
+  <!-- Style Sheet(s) -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/nav.css">
+
+  <!--Google Fonts (13)-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Dots&family=Edu+AU+VIC+WA+NT+Hand&family=Glass+Antiqua&family=Indie+Flower&family=Kalnia+Glaze&family=Lora&family=Macondo&family=MedievalSharp&family=Metrophobic&family=Neucha&family=Shadows+Into+Light&family=Share+Tech+Mono&family=Zeyada&display=swap"
+    rel="stylesheet">
+
+  <!-- Link to the JavaScript file -->
+  <script src="../js/index.js" defer></script>
+  <script src="../js/login.js" defer></script>
+
+</head>
+
+<body>
+  <header>
+    <h1 class="center">404 Finds</h1>
+
+    <!-- NAV BAR -->
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="./about.html">About</a>
+      <a href="./products.html">Products</a>
+      <a id="login-link" class="active" href="./login.html">Log In</a>
+      <a id="transactions-link" href="./transactions.html" class="hidden">Transactions</a><br>
+
+      <button class="button spaced icon" onclick="location.href='../html/cart.html'">
+        <img src="../img/cart-shopping.svg" alt="Shopping cart icon">
+      </button>
+      <button id="logout" class="button space icon hidden">Log Out</button>
+
+    </nav>
+  </header>
+
+  <main>
+    <!-- CONTENT -->
+    <section>
+      <!-- CONTENT -->
+      <article class="center flex col">
+        <h2 class="center">Login</h2>
+
+        <form id="login-form" class="flex col center spaced">
+          <label>Username: <input id='username' name="username" type='text' required></label><br>
+          <label>Password: <input id='password' name="password" type='password' required></label>
+          <br>
+          <button id='log-in' class="button">Log In</button>
+        </form>
+
+        <a href="./signup.html" id="signup-link">Don't have an account? Create one now!</a>
+      </article>
+    </section>
+
+    <section id="secured-section" class="hidden">
+      <h1 class="center">Congrats! <br> You have successfully logged in!</h1>
+    </section>
+
+  </main>
+
+  <h2 id='error' class='hidden'>Something went wrong, please try again later!</h2>
+</body>
+
+</html>
+
+<!--
+Required File:
+Description
+
+public/index.html: *** MAIN PAGE ***
+This file should be your “homepage” or the starting place
+for the entire front endof your website.
+
+public/styles.css: *** MAIN CSS ***
+This file should contain the CSS styles for your front end.
+
+public/index.js: *** MAIN JS ***
+This file should contain your client-side JavaScript,
+which will call the API you build in your app.js and
+provide other front end behavior for the features you implement.
+
+app.js: *** LOGIN VALIDATION ***
+This file should contain the Node.js service that is your back end API.
+
+<insert-file-name>.db: *** PRODUCTS AND INVENTORY?? ***
+This file should contain the database for your website.
+You are required to create a database and use SQL to access it.
+You cannot use file I/O! Your database must include at least 3 tables
+and use at least 1 foreign key. Each table must have at least 2 columns
+(for more information see Database Requirements).
+
+package.json: *** ??? ***
+This file should contain your project dependencies (e.g. express) which you
+initialize using npm init.
+
+APIDOC.md: *** ??? ***
+This file is used to document your app.js web service.
+
+tables.sql: *** PRODUCTS AND INVENTORY?? LOGIN AND ACCOUNT INFO?? ***
+NEW FILE REQUIREMENT! This file should include any CREATE statements
+you used in your database. This file does not need to include header
+documentation (this is the only exception - all other files must include documentation).
+-->

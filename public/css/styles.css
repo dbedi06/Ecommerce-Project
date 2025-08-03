@@ -1,0 +1,258 @@
+/*
+Heather Marquardt & Dilshan Bedi
+
+154 AA: Quinton
+Final Project
+This is the styles.css sheet
+It styles most of the stuff on our website
+*/
+
+/* **************************** SUPPORT CSS FILES **************************** */
+
+@import "./nav.css";
+
+@import "./font.css";
+
+@import "./lists.css";
+
+@import "./objects.css";
+
+/* **************************** MAIN **************************** */
+
+body { /* not being used */
+  background-image: url("");
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: repeat;
+  background-size: cover;
+  background-color: #9e9e9e; /* Lt Grey */
+}
+
+.grey-box {
+  background-color: #2d2d2d9f; /* Dark Grey */
+}
+
+.spaced {
+  border-radius: 12px; /* how rounded the edges are */
+  padding: 2px; /* inside buffer between edge and content */
+  margin: 5px; /* space around outside: top, right, bottom, left */
+  justify-content: space-evenly;
+}
+
+/* **************************** HIDE/SHOW **************************** */
+
+/* Hidden Classes */
+.hidden {
+  display: none;
+}
+
+/* Overrides images not being hidden */
+img.hidden {
+  display: none;
+}
+
+/* Visible Classes */
+.visible {
+  display: block;
+}
+
+/* **************************** ALIGNMENT & SPACING **************************** */
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.col {
+  flex-direction: column; /* Stack elements vertically */
+}
+
+.row {
+  flex-direction: row; /* Stack elements horizontally */
+}
+
+.center {
+  text-align: center;
+  justify-content: center;
+  align-items: center; /* Center child elements horizontally */
+  align-self: center;
+  display: block;
+}
+
+.main-text {
+  text-align: justify;
+  color: #000f61; /* Dark Blue */
+}
+
+/* **************************** Contact Form **************************** */
+.form {
+  text-align: center;
+  display: block;
+}
+
+form {
+  display: inline-block;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+/* Filters + View Button */
+
+#filters {
+  width: 100%;
+  text-align: center;
+}
+
+#filters h3 {
+  color: #ecfb99;
+}
+
+#filters label, #filters input {
+  color: #000f61;
+  font-size: large;
+  margin-right: 1%;
+}
+
+#view-btn, #product-view button, #log-in, #sign-up, #cart-display button, #yes, #no {
+  width: 25%;
+  background-color: white;
+  color: #000f61;
+  font-size: large;
+  font-weight: bold;
+}
+
+/* Product View Styles */
+
+#product-view {
+  width: 100%;
+  margin-top: 2%;
+  margin-bottom: 2%;
+}
+
+#product-view button, #product-view img, #product-view form, #product-view input {
+  display: block;
+  margin: auto;
+}
+
+#product-view h3:first-of-type {
+  border-top: 10px solid #000f61;
+}
+
+#product-view h3:last-of-type {
+  border-bottom: 10px solid #000f61;
+}
+
+#product-view h3 {
+  background-color: white;
+  color: #000f61;
+  margin-top: 0%;
+  margin-bottom: 0%;
+  padding: 10px;
+  border-right: 10px solid #000f61;
+  border-left: 10px solid #000f61;
+  font-size: larger;
+}
+
+#product-view img {
+  width: 500px;
+  height: 500px;
+  margin: 25px auto;
+}
+
+#product-view input {
+  width: 15%;
+  margin: 25px auto;
+  font-size: large;
+  font-weight: bold;
+}
+
+/* Login and Signup */
+
+#login-form label, #login-form input, #signup-form label, #signup-form input {
+  margin: 25px auto;
+  font-size: large;
+  font-weight: 900;
+}
+
+#login-form label, #signup-form label {
+  color: #ecfb99;
+}
+
+#signup-link {
+  font-size: large;
+  font-weight: bold;
+  color: #000f61;
+}
+
+/* Cart */
+
+#cart-display {
+  text-align: center;
+}
+
+#cart-display div {
+  border: 10px solid #000f61;
+  padding: 3%;
+  margin: 15px auto;
+  background-color: yellowgreen;
+}
+
+#cart-display img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+
+#cart-display h3 {
+  font-size: larger;
+  color: #000f61;
+}
+
+#checkout {
+  text-align: center;
+  margin: auto;
+}
+
+#checkout label, #currency {
+  font-size: larger;
+  margin-bottom: 25px;
+}
+
+#checkout label {
+  font-weight: bold;
+  color: #ecfb99;
+}
+
+#yes, #no {
+  margin: auto 15px;
+}
+
+/* Transactions Page */
+
+#transactions {
+  text-align: center;
+  color: #000f61;
+}
+
+#transactions div {
+  border: 10px solid #000f61;
+  padding: 3%;
+  margin: 15px auto;
+  background-color: yellowgreen;
+}
+
+#transactions h3 {
+  font-size: x-large;
+}
+
+#transactions p {
+  font-size: larger;
+}
+
+/* Error */
+
+#error {
+  color: red;
+  text-align: center;
+}

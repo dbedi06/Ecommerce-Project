@@ -1,0 +1,63 @@
+/*
+Heather Marquardt & Dilshan Bedi
+
+154 AA: Quinton
+Final Project
+This is the font.css sheet
+It styles the fonts for our website
+*/
+
+/* **************************** PARAGRAPHS **************************** */
+
+/* **************************** FONT-FAMILIES **************************** */
+
+h1, h2 {
+  font-family: "Glass Antiqua", serif; /* neat round */
+}
+
+.fnt-sil {
+  font-family: "Shadows Into Light", sans-serif; /* neat narrow leaning */
+}
+
+.fnt-mac {
+  font-family: "Macondo", cursive; /* Medieval Casual */
+}
+
+button {
+  font-family: "Indie Flower", serif; /* mixed handwriting */
+}
+
+/* **************************** FONT-COLORS **************************** */
+
+body { /* SO I CAN SEE WHAT ISN'T BEING MODIFIED ELSEWHERE */
+  color: #ff0000; /* Bright Red */
+}
+
+h1 {
+  color: #37007b; /* Dark Purple */
+  font-size: 60pt;
+}
+
+h2 {
+  color: #ffffff; /* White */
+  font-size: 36pt;
+}
+
+#logout {
+  color: #ecfb99;
+  font-size: large;
+}
+
+/* **************************** FONT SIZES **************************** */
+
+.fnt-18 {
+  font-size: 18px;
+}
+
+.fnt-20 {
+  font-size: 20pt;
+}
+
+.fnt-30 {
+  font-size: 30pt;
+}

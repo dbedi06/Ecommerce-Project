@@ -1,0 +1,80 @@
+<!--
+Heather Marquardt & Dilshan Bedi
+
+154 AA: Quinton
+Final Project
+This is the cart.html page
+It builds a page to display the user's cart
+-->
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <!-- Page/Tab Title -->
+  <title>Cart</title>
+
+  <meta charset="utf-8">
+
+  <!-- Style Sheet(s) -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/nav.css">
+
+  <!--Google Fonts (13)-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Dots&family=Edu+AU+VIC+WA+NT+Hand&family=Glass+Antiqua&family=Indie+Flower&family=Kalnia+Glaze&family=Lora&family=Macondo&family=MedievalSharp&family=Metrophobic&family=Neucha&family=Shadows+Into+Light&family=Share+Tech+Mono&family=Zeyada&display=swap"
+    rel="stylesheet">
+
+  <!-- Link to the JavaScript file(s) -->
+  <script src="../js/index.js" defer></script>
+  <script src="../js/cart.js" defer></script>
+</head>
+
+<body>
+  <header class="center">
+    <h1>404 Finds</h1>
+
+    <!-- NAV BAR -->
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="./about.html">About</a>
+      <a href="./products.html">Products</a>
+      <a id="login-link" href="./login.html">Log In</a>
+      <a id="transactions-link" href="./transactions.html" class="hidden">Transactions</a><br>
+
+      <button class="button spaced icon active" onclick="location.href='../html/cart.html'">
+        <img src="../img/cart-shopping.svg" alt="Shopping cart icon">
+      </button>
+      <button id="logout" class="button space icon hidden">Log Out</button>
+
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="center">Cart Landing Page</h2>
+
+    <section id="cart-display">
+
+    </section>
+
+    <section id="checkout" class="hidden">
+      <label for="currency">Choose your way of payment:</label>
+
+      <select name="currency" id="currency">
+        <option value="card">Card</option>
+        <option value="giftcard">Gift Card</option>
+        <option value="counterfeit">Counterfeit</option>
+        <option value="paypal">PayPal</option>
+      </select>
+      <br>
+    </section>
+
+    </main>
+
+  <h2 id='error' class='hidden'>Something went wrong, please try again later!</h2>
+</body>
+
+</html>
